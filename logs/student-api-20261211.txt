@@ -1,0 +1,18 @@
+2026-12-11 21:07:07.182 +05:30 [INF] Student API application started
+2026-12-11 21:07:07.436 +05:30 [INF] Now listening on: https://localhost:7166
+2026-12-11 21:07:07.442 +05:30 [INF] Now listening on: http://localhost:5005
+2026-12-11 21:07:07.732 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-11 21:07:07.735 +05:30 [INF] Hosting environment: Development
+2026-12-11 21:07:07.737 +05:30 [INF] Content root path: D:\HCL TRAINING\StudentLoggingAPI
+2026-12-11 21:07:22.224 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7166/ - null null
+2026-12-11 21:07:22.442 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7166/ - 404 null null 219.5561ms
+2026-12-11 21:07:22.457 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7166/, Response status code: 404
+2026-12-11 21:07:24.545 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7166/ - null null
+2026-12-11 21:07:24.557 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7166/ - 404 null null 12.6392ms
+2026-12-11 21:07:24.567 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7166/, Response status code: 404
+2026-12-11 21:08:22.509 +05:30 [INF] Student API application started
+2026-12-11 21:08:22.706 +05:30 [INF] Now listening on: https://localhost:7001
+2026-12-11 21:08:22.714 +05:30 [INF] Now listening on: http://localhost:5000
+2026-12-11 21:08:22.882 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-11 21:08:22.884 +05:30 [INF] Hosting environment: Development
+2026-12-11 21:08:22.886 +05:30 [INF] Content root path: D:\HCL TRAINING\StudentLoggingAPI
